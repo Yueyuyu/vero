@@ -1,0 +1,14 @@
+/.local/
+**/target/
+**/node_modules/
+**/dist/
+**/.vite/
+**/gen/schemas/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.log
