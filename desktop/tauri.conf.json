@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Vero",
+  "version": "0.1.0",
+  "identifier": "dev.vero.workbench",
+  "build": {
+    "devUrl": "http://127.0.0.1:5173",
+    "frontendDist": "../frontend/dist",
+    "beforeDevCommand": { "script": "npm run dev", "cwd": "../frontend" },
+    "beforeBuildCommand": { "script": "npm run build", "cwd": "../frontend" }
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Vero",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 680,
+        "minHeight": 500
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost http://127.0.0.1:*"
+    }
+  },
+  "bundle": { "active": false, "icon": ["icons/icon.png", "icons/icon.ico"] }
+}
